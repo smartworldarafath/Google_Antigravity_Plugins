@@ -56,6 +56,13 @@
 
 </div>
 
+
+<p align="center">
+  <a href="https://github.com/smartworldarafath/Google_Antigravity_Plugins/releases"><img src="https://img.shields.io/github/downloads/smartworldarafath/Google_Antigravity_Plugins/total?style=for-the-badge&logo=github&color=0ea5e9&label=Downloads" alt="Total Downloads" /></a>
+  <a href="https://hits.sh/github.com/smartworldarafath/Google_Antigravity_Plugins/"><img src="https://hits.sh/github.com/smartworldarafath/Google_Antigravity_Plugins.svg?style=for-the-badge&label=Visits&color=8b5cf6" alt="Total Visits" /></a>
+  <a href="https://github.com/smartworldarafath/Google_Antigravity_Plugins/watchers"><img src="https://img.shields.io/github/watchers/smartworldarafath/Google_Antigravity_Plugins?style=for-the-badge&logo=github&color=10b981&label=Watching" alt="Watching" /></a>
+</p>
+
 ## 🌟 Overview
 
 **`Google_Antigravity_Plugins`** is a curated, production-grade directory containing **57 verified plugins** natively built and optimized for **Google Antigravity**.
